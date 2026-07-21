@@ -1,0 +1,6 @@
+{
+    "BUFFERSIZE" : 1024,
+    "HOST" : "127.0.0.1",
+    "PORT" : 1269,
+    "ENCODAGE" : "utf8"
+}
