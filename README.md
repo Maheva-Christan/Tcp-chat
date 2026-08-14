@@ -103,7 +103,7 @@ tcp-chat/
 Clone the repository
 
 ```bash
-git clone https://github.com/Maheva-Christan/tcp-chat.git
+git clone https://github.com/M-Christan/tcp-chat.git
 ```
 
 Move into the directory
